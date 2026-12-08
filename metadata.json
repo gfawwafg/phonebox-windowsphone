@@ -1,0 +1,6 @@
+{
+  "name": "Metro Phone",
+  "description": "A Windows Phone-inspired dialer, speed dial, call history, people hub, visual voicemail, and interactive live call experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
